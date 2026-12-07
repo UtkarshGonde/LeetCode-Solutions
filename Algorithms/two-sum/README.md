@@ -5,7 +5,7 @@
 | Problem | [Two Sum](https://leetcode.com/problems/two-sum/) |
 | Difficulty | Easy |
 | Category | Algorithms |
-| Latest language | Python3 |
+| Latest language | Java |
 | Last synced | 2026-12-07 |
 
 ## Topics
@@ -14,6 +14,7 @@ Array, Hash Table
 
 ## Solutions
 
+- [solution.java](solution.java)
 - [solution.py](solution.py)
 
 ---
