@@ -7,7 +7,7 @@ My accepted LeetCode solutions, synced automatically.
 
 | Total | Easy | Medium | Hard |
 |---|---|---|---|
-| 98 | 58 | 35 | 5 |
+| 99 | 58 | 36 | 5 |
 
 | # | Problem | Difficulty | Category | Languages | LeetCode |
 |---|---|---|---|---|---|
@@ -78,6 +78,7 @@ My accepted LeetCode solutions, synced automatically.
 | 1137 | [N-th Tribonacci Number](Algorithms/n-th-tribonacci-number) | Easy | Algorithms | Python3 | [Link](https://leetcode.com/problems/n-th-tribonacci-number/) |
 | 1141 | [User Activity for the Past 30 Days I](Database/user-activity-for-the-past-30-days-i) | Easy | Database | MySQL | [Link](https://leetcode.com/problems/user-activity-for-the-past-30-days-i/) |
 | 1148 | [Article Views I](Database/article-views-i) | Easy | Database | MySQL | [Link](https://leetcode.com/problems/article-views-i/) |
+| 1158 | [Market Analysis I](Database/market-analysis-i) | Medium | Database | MySQL | [Link](https://leetcode.com/problems/market-analysis-i/) |
 | 1174 | [Immediate Food Delivery II](Database/immediate-food-delivery-ii) | Medium | Database | MySQL | [Link](https://leetcode.com/problems/immediate-food-delivery-ii/) |
 | 1179 | [Reformat Department Table](Database/reformat-department-table) | Easy | Database | MySQL | [Link](https://leetcode.com/problems/reformat-department-table/) |
 | 1193 | [Monthly Transactions I](Database/monthly-transactions-i) | Medium | Database | MySQL | [Link](https://leetcode.com/problems/monthly-transactions-i/) |
