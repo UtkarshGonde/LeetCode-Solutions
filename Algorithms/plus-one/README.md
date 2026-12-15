@@ -81,10 +81,11 @@
 
 | Language | File | Runtime | Memory | Last accepted |
 |---|---|---|---|---|
+| Java | [solution.java](solution.java) | 0 ms (beats 100.0%) | 43 MB (beats 36.9%) | 2026-12-15 |
 | Python3 | [solution.py](solution.py) | 0 ms (beats 100.0%) | 19.3 MB (beats 23.9%) | 2026-12-15 |
 
 ---
 
 Automatically synchronized using [LeetCode AutoSync](https://github.com/UtkarshGonde/LeetCode-AutoSync).
 
-<!-- autosync-meta: {"version":1,"languages":{"Python3":{"file":"solution.py","submissionId":"2217521245","submittedAt":"2026-12-15T09:02:16.000Z","runtime":"0 ms","runtimePercentile":100,"memory":"19.3 MB","memoryPercentile":23.919700000000002,"notes":[]}}} -->
+<!-- autosync-meta: {"version":1,"languages":{"Python3":{"file":"solution.py","submissionId":"2217521245","submittedAt":"2026-12-15T09:02:16.000Z","runtime":"0 ms","runtimePercentile":100,"memory":"19.3 MB","memoryPercentile":23.919700000000002,"notes":[]},"Java":{"file":"solution.java","submissionId":"2217524394","submittedAt":"2026-12-15T09:06:26.000Z","runtime":"0 ms","runtimePercentile":100,"memory":"43 MB","memoryPercentile":36.94019999999997,"notes":[]}}} -->
