@@ -74,10 +74,11 @@ World table:
 
 | Language | File | Runtime | Memory | Last accepted |
 |---|---|---|---|---|
+| Pandas | [solution.py](solution.py) | 327 ms (beats 12.5%) | 68.7 MB (beats 49.6%) | 2026-07-01 |
 | MySQL | [solution.sql](solution.sql) | 291 ms (beats 69.3%) | 0B (beats 100.0%) | 2026-05-22 |
 
 ---
 
 Automatically synchronized using [LeetCode AutoSync](https://github.com/UtkarshGonde/LeetCode-AutoSync).
 
-<!-- autosync-meta: {"version":1,"languages":{"MySQL":{"file":"solution.sql","submissionId":"2010169921","submittedAt":"2026-05-22T18:22:09.000Z","runtime":"291 ms","runtimePercentile":69.33439999999995,"memory":"0B","memoryPercentile":100,"notes":[]}}} -->
+<!-- autosync-meta: {"version":1,"languages":{"MySQL":{"file":"solution.sql","submissionId":"2010169921","submittedAt":"2026-05-22T18:22:09.000Z","runtime":"291 ms","runtimePercentile":69.33439999999995,"memory":"0B","memoryPercentile":100,"notes":[]},"Pandas":{"file":"solution.py","submissionId":"2052040463","submittedAt":"2026-07-01T07:22:06.000Z","runtime":"327 ms","runtimePercentile":12.54469999999997,"memory":"68.7 MB","memoryPercentile":49.59419999999996,"notes":[]}}} -->
