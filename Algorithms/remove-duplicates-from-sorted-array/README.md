@@ -77,9 +77,10 @@ It does not matter what you leave beyond the returned k (hence they are undersco
 | Language | File | Runtime | Memory | Last accepted |
 |---|---|---|---|---|
 | Java | [solution.java](solution.java) | 1 ms (beats 99.7%) | 46.9 MB (beats 10.3%) | 2026-04-06 |
+| Python3 | [solution.py](solution.py) | 0 ms (beats 100.0%) | 20.7 MB (beats 12.7%) | 2026-05-28 |
 
 ---
 
 Automatically synchronized using [LeetCode AutoSync](https://github.com/UtkarshGonde/LeetCode-AutoSync).
 
-<!-- autosync-meta: {"version":1,"languages":{"Java":{"file":"solution.java","submissionId":"1970859649","submittedAt":"2026-04-06T18:04:19.000Z","runtime":"1 ms","runtimePercentile":99.6907,"memory":"46.9 MB","memoryPercentile":10.292299999999997,"notes":[]}}} -->
+<!-- autosync-meta: {"version":1,"languages":{"Java":{"file":"solution.java","submissionId":"1970859649","submittedAt":"2026-04-06T18:04:19.000Z","runtime":"1 ms","runtimePercentile":99.6907,"memory":"46.9 MB","memoryPercentile":10.292299999999997,"notes":[]},"Python3":{"file":"solution.py","submissionId":"2015606402","submittedAt":"2026-05-28T15:15:46.000Z","runtime":"0 ms","runtimePercentile":100,"memory":"20.7 MB","memoryPercentile":12.699699999999979,"notes":[]}}} -->
