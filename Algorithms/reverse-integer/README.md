@@ -1,0 +1,61 @@
+# 7. Reverse Integer
+
+| Detail | Information |
+|---|---|
+| Problem | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) |
+| Difficulty | Medium |
+| Category | Algorithms |
+| Topics | Math |
+| Last synced | 2026-12-15 |
+
+## Problem
+
+<details>
+<summary>Show description</summary>
+
+<p>Given a signed 32-bit integer <code>x</code>, return <code>x</code><em> with its digits reversed</em>. If reversing <code>x</code> causes the value to go outside the signed 32-bit integer range <code>[-2<sup>31</sup>, 2<sup>31</sup> - 1]</code>, then return <code>0</code>.</p>
+
+<p><strong>Assume the environment does not allow you to store 64-bit integers (signed or unsigned).</strong></p>
+
+<p>&nbsp;</p>
+<p><strong class="example">Example 1:</strong></p>
+
+<pre>
+<strong>Input:</strong> x = 123
+<strong>Output:</strong> 321
+</pre>
+
+<p><strong class="example">Example 2:</strong></p>
+
+<pre>
+<strong>Input:</strong> x = -123
+<strong>Output:</strong> -321
+</pre>
+
+<p><strong class="example">Example 3:</strong></p>
+
+<pre>
+<strong>Input:</strong> x = 120
+<strong>Output:</strong> 21
+</pre>
+
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
+
+<ul>
+	<li><code>-2<sup>31</sup> &lt;= x &lt;= 2<sup>31</sup> - 1</code></li>
+</ul>
+
+</details>
+
+## Solutions
+
+| Language | File | Runtime | Memory | Last accepted |
+|---|---|---|---|---|
+| Java | [solution.java](solution.java) | 1 ms (beats 100.0%) | 40.5 MB (beats 100.0%) | 2024-08-05 |
+
+---
+
+Automatically synchronized using [LeetCode AutoSync](https://github.com/UtkarshGonde/LeetCode-AutoSync).
+
+<!-- autosync-meta: {"version":1,"languages":{"Java":{"file":"solution.java","submissionId":"1345153625","submittedAt":"2024-08-05T08:55:35.000Z","runtime":"1 ms","runtimePercentile":100,"memory":"40.5 MB","memoryPercentile":99.9969,"notes":[]}}} -->
