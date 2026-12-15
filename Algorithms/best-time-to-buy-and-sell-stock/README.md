@@ -52,9 +52,10 @@ Note that buying on day 2 and selling on day 1 is not allowed because you must b
 | Language | File | Runtime | Memory | Last accepted |
 |---|---|---|---|---|
 | Java | [solution.java](solution.java) | 2 ms (beats 51.7%) | 61.7 MB (beats 100.0%) | 2024-08-14 |
+| Python3 | [solution.py](solution.py) | 29 ms (beats 84.4%) | 28.7 MB (beats 19.8%) | 2026-05-28 |
 
 ---
 
 Automatically synchronized using [LeetCode AutoSync](https://github.com/UtkarshGonde/LeetCode-AutoSync).
 
-<!-- autosync-meta: {"version":1,"languages":{"Java":{"file":"solution.java","submissionId":"1354973190","submittedAt":"2024-08-14T03:58:31.000Z","runtime":"2 ms","runtimePercentile":51.738,"memory":"61.7 MB","memoryPercentile":99.96000000000004,"notes":[]}}} -->
+<!-- autosync-meta: {"version":1,"languages":{"Java":{"file":"solution.java","submissionId":"1354973190","submittedAt":"2024-08-14T03:58:31.000Z","runtime":"2 ms","runtimePercentile":51.738,"memory":"61.7 MB","memoryPercentile":99.96000000000004,"notes":[]},"Python3":{"file":"solution.py","submissionId":"2015612304","submittedAt":"2026-05-28T15:22:49.000Z","runtime":"29 ms","runtimePercentile":84.41579999999998,"memory":"28.7 MB","memoryPercentile":19.787499999999984,"notes":[]}}} -->
